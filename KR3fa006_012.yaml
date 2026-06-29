@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa006/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第四箭自大寒後六日用至立春前三日自小雪前七日用至小雪日晝四十一刻夜五十九刻第五箭自立春前二日用至立春後三日自立冬後二日用至立冬後七日晝四十二刻夜五十八刻第六箭自立春後四日用至雨水前六日自立冬前四日用至立冬後一日晝四十三刻夜五十七刻
+  hash: sha256:fc2663b7b4b4ec75f55901f374a083f84f35d2d09f196eadc564bc2e5c853155
+metadata:
+  title: 準齋心制幾漏圖式
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa006.xml
+hash: sha256:05284aac6a75e8aa917a3fa37e4f7b17cedde8d0b3eed9823bf6fb4cf866ab93

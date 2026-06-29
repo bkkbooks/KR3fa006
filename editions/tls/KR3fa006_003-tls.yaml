@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa006/tls/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 準齋心制幾漏圖式
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa006.xml
+hash: sha256:fec6c8f766e5e97315ed46d895c9340ff25ed330f0a88928c8452b29a813e7aa

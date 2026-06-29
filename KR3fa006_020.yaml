@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa006/tls/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第十六箭自清明前一日用至清明後三日自白露後一日用至白露後六日晝五十三刻夜四十七刻第十七箭自清明後四日用至穀雨前六日自白露前五日用至白露日晝五十四刻夜四十六刻第十八箭自穀雨前五日用至穀雨日自處暑後五日用至白露前六日晝五十五刻夜四十五刻
+  hash: sha256:0616d4572ddf5d6b00bc618728dd8f8f996edb6f816505c509880cdd41e4a8b3
+metadata:
+  title: 準齋心制幾漏圖式
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa006.xml
+hash: sha256:5990605862df7f5996509a3e6350e201954e3ba37a856f6201f629da4364eb29

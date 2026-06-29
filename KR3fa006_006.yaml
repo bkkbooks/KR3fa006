@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa006/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 水不篩濾則塵垢成積或有滯澀當以猪髮透之此荊公明州刻漏銘所謂匪器則弊人存政舉者也几晝夜百刻節序短長日出為晝日入為夜發更皆在日入二刻半後攢點皆在日出二刻半前分界定數二十有五箭如冬至後自第一箭順數用之夏至後自二十五箭逆數用之却依日曆參照節候今序分晝夜更點昏曉之度圖述于後惟此小壺準的隨水校定功在一竅蕪孔竅微細謹通絲髮惟要澄濾水清略無塵浫不滯水道為佳上壺水滿則疾流注如線水至半壺漸遲將滴至下水
+  hash: sha256:536e9ecc7fce4e7d2390aa64049409931c1ab462196bc1406ff6640c25d4d9e4
+metadata:
+  title: 準齋心制幾漏圖式
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa006.xml
+hash: sha256:e96d0001705efe8dea13eec0fd84fb6ffe43a964b41493a8e2a14d8f5c74d72c

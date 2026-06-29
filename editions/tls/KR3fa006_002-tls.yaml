@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa006/tls/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 器用上下兩壺盖架濾水篩浮𦫜籌箭一套景輪髪透子圗式昔挈壺氏之制漏壺也有四其一曰天池其二曰平水三曰受水四曰減水規模宏大惟可施之官府若夫燕居則煩矣近時雖有異製多是不準盖推測不得其法故也只知百刻平分殊不究水之昇降方其滿則連淺則遲差舛由此逢吉以心法創
+  hash: sha256:f0b137a9b7aeb71caeb3b1d39c1010ede4ac2afaf65e5eb53f2ea5d1b7f59384
+metadata:
+  title: 準齋心制幾漏圖式
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa006.xml
+hash: sha256:61c40614b1f8bc78b755091c767551ca418f0cdc26e3d32bbb9521fa6f8b3d29

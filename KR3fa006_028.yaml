@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa006/tls/v1/juan/28
+seq: 28
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 此斛壺漏箭制度準齊心製几漏圗式共二種見諸文淵閣書目陰陽書字字號準齊字五十四銅壺字五十四本敘次先後互易從其古本之流傳也原書舊鈔當是影宋余恐流傳未廣録副以便傳觀或互相鈔録俾晦者益彰豈不快與道光癸未仲冬月蕘夫書附録經籍考一則刻漏圖一卷朝氏曰皇朝燕肅撰肅有巧思上蓮花漏法嘗知潼州有石刻存焉洛陽宋君者增損肅之法為此圖仲冬二十有八日蕘夫記
+  hash: sha256:e3891bb307a3dec6f9ae959526880dc1b2e1ae1bfa792baddab6fc24d03c8009
+metadata:
+  title: 準齋心制幾漏圖式
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa006.xml
+hash: sha256:e0b93a29c6286f5fb9e1f57f60367c8c27c154c6c216a449c0250978c5ac7174

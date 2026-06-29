@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa006/tls/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 茲小壺因水之淺滿昇降推測上契天運昬曉相符書叅日景夜應中星畧無頃刻之荖尤且水之去來不露內可施之堂奧外可帶之舟車至於夙夜在公優游燕處皆可置之坐隅備知時刻之正冣便宜士大夫出入起居之用豈云小補哉箭分兩靣自卯至酉為晝自酉至卯為夜下卯酉之餘刻以備晝夜長短之候裝水之法遇早以濾水篩搭於壺口以新水和舊水濾入壺中但取接此時刻晝際晚亦如之或遇日出更以景輪圭格印證其端的無分毫爽器不洗擢則挨𡏖不除
+  hash: sha256:1422eedd698e3dd6025dc23af3680351a0ce0ce85b328e581e71e428132c1b30
+metadata:
+  title: 準齋心制幾漏圖式
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa006.xml
+hash: sha256:6e2e6d2a2b17411f503d7817a96a0ac2e922971db41896c4c9f3e3e1cb5243d6
