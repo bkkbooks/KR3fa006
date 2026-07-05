@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 淺其滴尤慢蓋水有重輕流有遲疾不可視之常流或有垢滯只可用猪髮穿透切不可用竹木典針動及竅眼絻略有分毫侵損便成廢器切冝慎之如遇收拾須管拭抹乾淨常以猪髮穿透庶母蹇塞之弊也事冝畢備用贊古嚴準齊孫逢古叙
-  hash: sha256:5f009fc688e2a3b29d0c3c2db64ddef9d7297ed47bdf5163c25c1eae051409ca
+  text: 淺其滴尤慢盖水有重輕流有遅疾不可視之常流或有垢滯只可用猪髪穿透切不可用竹木典針動及竅眼絻畧有分毫侵損便成廢器切冝慎之如遇收拾湏管拭抹乾淨常以猪髪穿透庶母蹇塞之弊也事冝畢備用賛古嚴準齋孫逢古叙
+  hash: sha256:769d973008d7a74997d7b37980a2360080ed6e1a7567eb432313a5f1f05e35a4
 metadata:
   title: 準齋心制幾漏圖式
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa006.xml
-hash: sha256:3e2a8294ee68eb305981a5713ab040fd539e70904df4048c327efc23cc2ffd9b
+hash: sha256:b67c5e32d906d2eb5e7a74476b2e3486ee687dcd3a29b2a5fe0dba320f63d801
